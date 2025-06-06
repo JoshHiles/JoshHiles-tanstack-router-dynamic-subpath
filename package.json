@@ -1,0 +1,35 @@
+{
+	"name": "tanstack-router-dynamic-subpath",
+	"private": true,
+	"type": "module",
+	"scripts": {
+		"ui:build": "vite build",
+		"build": "pnpm run ui:build && tsx ./build.ts",
+		"server:dev": "node ./server-dist/server.mjs",
+		"dev": "pnpm run build && pnpm run server:dev"
+	},
+	"dependencies": {
+		"@tanstack/react-router": "^1.114.25",
+		"cors": "^2.8.5",
+		"express": "^5.1.0",
+		"react": "^19.0.0",
+		"react-dom": "^19.0.0"
+	},
+	"devDependencies": {
+		"@biomejs/biome": "1.9.4",
+		"@tanstack/react-router-devtools": "^1.114.27",
+		"@tanstack/router-plugin": "^1.120.16",
+		"@types/cors": "^2.8.18",
+		"@types/express": "^5.0.1",
+		"@types/node": "^22.13.13",
+		"@types/react": "^19.0.12",
+		"@types/react-dom": "^19.0.4",
+		"@vitejs/plugin-react": "^4.5.1",
+		"esbuild": "^0.25.5",
+		"tsc-alias": "^1.8.11",
+		"tsx": "^4.19.2",
+		"typescript": "^5.8.2",
+		"vite": "^6.3.5"
+	},
+	"packageManager": "pnpm@10.7.1"
+}
